@@ -67,3 +67,5 @@
 {"added_at": "2026-11-28T16:21:00+00:00", "called_at": "2026-11-28T16:04:12+00:00", "coin": "O", "direction": "long", "evidence": "[2026-11-28T16:04:12+00:00] bot some #O  Target x5 min.", "source": "t.me/binance_futures"}
 {"added_at": "2026-11-28T16:21:00+00:00", "called_at": "2026-11-28T16:17:22+00:00", "coin": "ELSA", "direction": "long", "evidence": "[2026-11-28T16:17:22+00:00] #ELSA BULLISH", "source": "t.me/binance_futures"}
 {"added_at": "2026-11-28T22:20:55+00:00", "called_at": "2026-11-28T16:55:10+00:00", "coin": "O", "direction": "long", "evidence": "[2026-11-28T16:55:10+00:00] bot some #O  Target x5 min.", "source": "t.me/binance_futures"}
+{"added_at": "2026-11-29T10:21:51+00:00", "called_at": "2026-11-29T05:52:04+00:00", "coin": "ELSA", "direction": "long", "evidence": "[2026-11-29T05:52:04+00:00] #ELSA BULLISH", "source": "t.me/binance_futures"}
+{"added_at": "2026-11-29T10:21:51+00:00", "called_at": "2026-11-29T06:41:00+00:00", "coin": "O", "direction": "long", "evidence": "[2026-11-29T06:41:00+00:00] Break out => Retesting  Add more #O", "source": "t.me/binance_futures"}
