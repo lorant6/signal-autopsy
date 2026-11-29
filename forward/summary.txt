@@ -1,20 +1,20 @@
-n = 65
+n = 66
 failed = 3
-pending = 3
+pending = 2
 horizon_h = 24.0
-gross_mean = -4.51
-net_mean = -5.22
-median = -3.1
-stdev = 12.45
-t_stat = -3.38
+gross_mean = -5.01
+net_mean = -5.72
+median = -3.11
+stdev = 12.99
+t_stat = -3.58
 wins = 21
-hit_rate = 32.3
-pre_move_mean = 2.03
+hit_rate = 31.8
+pre_move_mean = 1.97
 pre_move_positive = 44
-verdict = loses money after costs at n=65 (mean -5.22%, t=-3.38) — the forward ledger contradicts the screenshots
+verdict = loses money after costs at n=66 (mean -5.72%, t=-3.58) — the forward ledger contradicts the screenshots
 
 Signal Autopsy — forward book · t.me/binance_futures
-65 scored · 3 open · 3 unpriceable
-mean -5.22% net · median -3.10% · sd 12.45 · t -3.38
-21/65 profitable · pre-call drift +2.03%
-VERDICT: loses money after costs at n=65 (mean -5.22%, t=-3.38) — the forward ledger contradicts the screenshots
+66 scored · 2 open · 3 unpriceable
+mean -5.72% net · median -3.11% · sd 12.99 · t -3.58
+21/66 profitable · pre-call drift +1.97%
+VERDICT: loses money after costs at n=66 (mean -5.72%, t=-3.58) — the forward ledger contradicts the screenshots
