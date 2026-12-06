@@ -1,6 +1,6 @@
 n = 68
 failed = 3
-pending = 4
+pending = 5
 horizon_h = 24.0
 gross_mean = -5.42
 net_mean = -6.13
@@ -14,7 +14,9 @@ pre_move_positive = 46
 verdict = loses money after costs at n=68 (mean -6.13%, t=-3.75) — the forward ledger contradicts the screenshots
 
 Signal Autopsy — forward book · t.me/binance_futures
-68 scored · 4 open · 3 unpriceable
+68 scored · 5 open · 3 unpriceable
 mean -6.13% net · median -3.11% · sd 13.50 · t -3.75
 22/68 profitable · pre-call drift +2.04%
 VERDICT: loses money after costs at n=68 (mean -6.13%, t=-3.75) — the forward ledger contradicts the screenshots
+
+new: ZEC long
