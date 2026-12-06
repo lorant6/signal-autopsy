@@ -74,3 +74,8 @@
 {"added_at": "2026-12-05T16:20:56+00:00", "called_at": "2026-12-05T14:24:33+00:00", "coin": "BTC", "direction": "short", "evidence": "[2026-12-05T14:24:33+00:00] #BTC Short TP 17k #ETH Short TP 500$", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-05T16:20:56+00:00", "called_at": "2026-12-05T14:24:33+00:00", "coin": "ETH", "direction": "short", "evidence": "[2026-12-05T14:24:33+00:00] #BTC Short TP 17k #ETH Short TP 500$", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-06T04:20:36+00:00", "called_at": "2026-12-05T23:02:41+00:00", "coin": "ZEC", "direction": "long", "evidence": "[2026-12-05T23:02:41+00:00] #ZEC Long", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-06T10:21:02+00:00", "called_at": "2026-12-06T08:37:46+00:00", "coin": "BLESS", "direction": "long", "evidence": "[2026-12-06T08:37:46+00:00] Buying #BLESS", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-06T10:21:02+00:00", "called_at": "2026-12-06T08:47:18+00:00", "coin": "BLESS", "direction": "long", "evidence": "[2026-12-06T08:47:18+00:00] #BLESS Bullish", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-06T10:21:02+00:00", "called_at": "2026-12-06T09:21:49+00:00", "coin": "BTC", "direction": "long", "evidence": "[2026-12-06T09:21:49+00:00] READY TO LONG BTC", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-06T10:21:02+00:00", "called_at": "2026-12-06T09:24:45+00:00", "coin": "BTC", "direction": "long", "evidence": "[2026-12-06T09:24:45+00:00] LONG #BTC", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-06T10:21:02+00:00", "called_at": "2026-12-06T09:49:35+00:00", "coin": "BTC", "direction": "long", "evidence": "[2026-12-06T09:49:35+00:00] LONG #BTC", "source": "t.me/binance_futures"}

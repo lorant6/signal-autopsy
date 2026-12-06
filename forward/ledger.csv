@@ -75,3 +75,8 @@ ETH,,short,2026-12-05T12:12:25+00:00,,,,,,,,t.me/binance_futures,True,horizon no
 BTC,,short,2026-12-05T14:24:33+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-06T14:24:33+00:00),
 ETH,,short,2026-12-05T14:24:33+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-06T14:24:33+00:00),
 ZEC,,long,2026-12-05T23:02:41+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-06T23:02:41+00:00),
+BLESS,,long,2026-12-06T08:37:46+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-07T08:37:46+00:00),
+BLESS,,long,2026-12-06T08:47:18+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-07T08:47:18+00:00),
+BTC,,long,2026-12-06T09:21:49+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-07T09:21:49+00:00),
+BTC,,long,2026-12-06T09:24:45+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-07T09:24:45+00:00),
+BTC,,long,2026-12-06T09:49:35+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-07T09:49:35+00:00),
