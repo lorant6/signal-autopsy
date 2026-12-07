@@ -1,22 +1,22 @@
-n = 72
+n = 73
 failed = 3
-pending = 14
+pending = 15
 horizon_h = 24.0
-gross_mean = -5.42
-net_mean = -6.12
-median = -3.5
-stdev = 13.12
-t_stat = -3.96
+gross_mean = -5.38
+net_mean = -6.09
+median = -3.53
+stdev = 13.03
+t_stat = -3.99
 wins = 22
-hit_rate = 30.6
-pre_move_mean = 1.85
+hit_rate = 30.1
+pre_move_mean = 1.81
 pre_move_positive = 48
-verdict = loses money after costs at n=72 (mean -6.12%, t=-3.96) — the forward ledger contradicts the screenshots
+verdict = loses money after costs at n=73 (mean -6.09%, t=-3.99) — the forward ledger contradicts the screenshots
 
 Signal Autopsy — forward book · t.me/binance_futures
-72 scored · 14 open · 3 unpriceable
-mean -6.12% net · median -3.50% · sd 13.12 · t -3.96
-22/72 profitable · pre-call drift +1.85%
-VERDICT: loses money after costs at n=72 (mean -6.12%, t=-3.96) — the forward ledger contradicts the screenshots
+73 scored · 15 open · 3 unpriceable
+mean -6.09% net · median -3.53% · sd 13.03 · t -3.99
+22/73 profitable · pre-call drift +1.81%
+VERDICT: loses money after costs at n=73 (mean -6.09%, t=-3.99) — the forward ledger contradicts the screenshots
 
-new: ETH long, FIGHT long
+new: ICNT long, ESP long
