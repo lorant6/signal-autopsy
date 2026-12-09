@@ -18,5 +18,3 @@ Signal Autopsy — forward book · t.me/binance_futures
 mean -5.04% net · median -3.09% · sd 12.64 · t -3.83
 31/92 profitable · pre-call drift +2.00%
 VERDICT: loses money after costs at n=92 (mean -5.04%, t=-3.83) — the forward ledger contradicts the screenshots
-
-new: ZETA long, EDEN long, ZEC long, ETH long, FIGHT long
