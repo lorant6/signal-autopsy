@@ -110,5 +110,7 @@ EDEN,38513,long,2026-12-10T04:46:04+00:00,0.13301742,0.10385964,64,-21.92,0.71,-
 ZEC,1437,long,2026-12-10T11:16:53+00:00,800.63250112,720.84732982,113,-9.97,0.71,-10.68,2.83,t.me/binance_futures,,,
 FIGHT,38963,long,2026-12-10T13:56:38+00:00,0.03079325,0.03445451,98,11.89,0.71,11.18,3.42,t.me/binance_futures,,,
 FIGHT,38963,long,2026-12-10T14:02:43+00:00,0.02959393,0.03448645,163,16.53,0.71,15.82,-1.45,t.me/binance_futures,,,
-FIGHT,,long,2026-12-11T04:08:00+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-12T04:08:00+00:00),
+FIGHT,38963,long,2026-12-11T04:08:00+00:00,0.03141678,0.0308082,180,-1.94,0.71,-2.65,-0.16,t.me/binance_futures,,,
 FIGHT,,long,2026-12-11T08:06:47+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-12T08:06:47+00:00),
+BTW,,long,2026-12-12T03:53:03+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T03:53:03+00:00),
+BTW,,long,2026-12-12T04:04:17+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T04:04:17+00:00),
