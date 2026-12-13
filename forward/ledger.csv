@@ -1,56 +1,56 @@
 coin,cmc_id,direction,called_at,entry,exit,bucket_lag_s,gross_pct,cost_pct,net_pct,pre_move_pct,source,pending,note,error
-BTC,1,short,2026-11-18T20:15:11+00:00,62691.62704363,62118.03847789,11,0.91,0.71,0.2,0.13,t.me/binance_futures,,,
-BTC,1,short,2026-11-19T00:33:23+00:00,62816.44912369,62015.15586387,203,1.28,0.71,0.57,-0.19,t.me/binance_futures,,,
-IRYS,38978,long,2026-11-19T00:34:05+00:00,0.01910709,0.02381027,245,24.61,0.71,23.9,7.44,t.me/binance_futures,,,
-IRYS,38978,long,2026-11-19T00:53:19+00:00,0.02067867,0.02367742,199,14.5,0.71,13.79,17.84,t.me/binance_futures,,,
-CROSS,,long,2026-11-19T00:59:15+00:00,,,,,,,,,,,CMC API 404: coin is inactive on CMC (delisted / no market) — its calls cannot be priced
-CROSS,,long,2026-11-19T01:01:55+00:00,,,,,,,,,,,CMC API 404: coin is inactive on CMC (delisted / no market) — its calls cannot be priced
-IRYS,38978,long,2026-11-19T01:20:12+00:00,0.02338959,0.02461929,12,5.26,0.71,4.55,24.2,t.me/binance_futures,,,
-CROSS,,long,2026-11-19T02:01:35+00:00,,,,,,,,,,,CMC API 404: coin is inactive on CMC (delisted / no market) — its calls cannot be priced
-IRYS,38978,long,2026-11-19T04:07:55+00:00,0.02370435,0.02181922,175,-7.95,0.71,-8.66,-3.81,t.me/binance_futures,,,
-ICNT,37070,long,2026-11-19T16:38:57+00:00,0.40578279,0.40940762,237,0.89,0.71,0.18,4.75,t.me/binance_futures,,,
-ICNT,37070,long,2026-11-20T08:40:35+00:00,0.4482676,0.36173728,35,-19.3,0.71,-20.01,-4.46,t.me/binance_futures,,,
-EVAA,38376,long,2026-11-20T12:51:43+00:00,5.84405971,5.96124515,103,2.01,0.71,1.3,-1.61,t.me/binance_futures,,,
-ETH,1027,short,2026-11-20T16:40:35+00:00,1643.15635368,1678.60717065,35,-2.16,0.71,-2.87,1.58,t.me/binance_futures,,,
-BTC,1,short,2026-11-20T18:13:31+00:00,58921.43851216,59988.18193493,211,-1.81,0.71,-2.52,0.76,t.me/binance_futures,,,
-EVAA,38376,long,2026-11-21T01:22:39+00:00,6.26338694,6.11829937,159,-2.32,0.71,-3.03,1.33,t.me/binance_futures,,,
-BLESS,38466,long,2026-11-21T06:56:17+00:00,0.01635338,0.0143844,77,-12.04,0.71,-12.75,10.11,t.me/binance_futures,,,
-ICNT,37070,long,2026-11-21T14:16:50+00:00,0.34600572,0.34050767,110,-1.59,0.71,-2.3,-0.15,t.me/binance_futures,,,
-IDOL,36775,long,2026-11-21T18:50:32+00:00,0.03290847,0.01417825,32,-56.92,0.71,-57.63,8.72,t.me/binance_futures,,,
-IDOL,36775,long,2026-11-22T04:15:44+00:00,0.01757582,0.01695673,44,-3.52,0.71,-4.23,-11.05,t.me/binance_futures,,,
-ENSO,38668,long,2026-11-22T04:52:48+00:00,0.51870673,0.48928259,168,-5.67,0.71,-6.38,3.59,t.me/binance_futures,,,
-BTC,1,long,2026-11-22T19:20:50+00:00,60655.95774658,61601.2100782,50,1.56,0.71,0.85,-0.03,t.me/binance_futures,,,
-ARIA,38102,long,2026-11-22T20:47:20+00:00,0.25711095,0.30428767,140,18.35,0.71,17.64,1.4,t.me/binance_futures,,,
-ARIA,38102,long,2026-11-23T04:39:17+00:00,0.28366371,0.31702424,257,11.76,0.71,11.05,2.55,t.me/binance_futures,,,
-PIEVERSE,38849,long,2026-11-23T10:44:37+00:00,3.71295449,3.10826638,277,-16.29,0.71,-17.0,6.59,t.me/binance_futures,,,
-ARIA,38102,long,2026-11-23T12:17:46+00:00,0.34722446,0.32108714,166,-7.53,0.71,-8.24,0.06,t.me/binance_futures,,,
-PIEVERSE,38849,long,2026-11-23T12:20:31+00:00,3.38888909,3.07984879,31,-9.12,0.71,-9.83,-10.54,t.me/binance_futures,,,
-BTC,1,long,2026-11-23T14:50:30+00:00,62986.26224487,60350.38416923,30,-4.18,0.71,-4.89,3.03,t.me/binance_futures,,,
-ELSA,39387,long,2026-11-23T15:35:37+00:00,0.10910644,0.08486026,37,-22.22,0.71,-22.93,-0.98,t.me/binance_futures,,,
-ARIA,38102,long,2026-11-23T17:22:56+00:00,0.27672757,0.29907286,176,8.07,0.71,7.36,1.41,t.me/binance_futures,,,
-BTC,1,long,2026-11-23T17:37:24+00:00,61677.16444444,59966.48464363,144,-2.77,0.71,-3.48,-1.6,t.me/binance_futures,,,
-ETH,1027,short,2026-11-23T17:41:18+00:00,1753.24493983,1682.74554951,78,4.02,0.71,3.31,0.72,t.me/binance_futures,,,
-CAP,40531,long,2026-11-23T19:13:15+00:00,0.10551023,0.09193716,195,-12.86,0.71,-13.57,1.77,t.me/binance_futures,,,
-BLESS,38466,long,2026-11-24T09:19:28+00:00,0.01804204,0.01668341,268,-7.53,0.71,-8.24,0.45,t.me/binance_futures,,,
-BLESS,38466,long,2026-11-24T09:22:13+00:00,0.01825459,0.0163578,133,-10.39,0.71,-11.1,1.23,t.me/binance_futures,,,
-LISTA,21533,long,2026-11-24T12:51:43+00:00,0.10510937,0.10666053,103,1.48,0.71,0.77,2.82,t.me/binance_futures,,,
-BTC,1,short,2026-11-25T01:43:52+00:00,59236.69415177,60633.29254463,232,-2.36,0.71,-3.07,0.44,t.me/binance_futures,,,
-ETH,1027,short,2026-11-25T01:43:52+00:00,1659.06068829,1697.62955233,232,-2.32,0.71,-3.03,0.6,t.me/binance_futures,,,
-ZEC,1437,short,2026-11-25T01:43:52+00:00,730.19327473,770.53648363,232,-5.53,0.71,-6.24,0.53,t.me/binance_futures,,,
-ZEC,1437,short,2026-11-25T01:46:58+00:00,729.25494687,770.8979589,118,-5.71,0.71,-6.42,0.76,t.me/binance_futures,,,
-BTC,1,short,2026-11-25T01:47:37+00:00,59273.99459863,60700.10056654,157,-2.41,0.71,-3.12,0.44,t.me/binance_futures,,,
-ETH,1027,short,2026-11-25T01:48:21+00:00,1659.37847161,1699.01061523,201,-2.39,0.71,-3.1,0.67,t.me/binance_futures,,,
-SOL,5426,short,2026-11-25T01:49:40+00:00,69.17037754,70.81690953,280,-2.38,0.71,-3.09,0.66,t.me/binance_futures,,,
-MMT,38231,long,2026-11-25T18:02:11+00:00,0.2922768,0.20743959,131,-29.03,0.71,-29.74,1.19,t.me/binance_futures,,,
-ZEC,1437,short,2026-11-25T19:25:30+00:00,762.35303572,715.96067645,30,6.09,0.71,5.38,-2.96,t.me/binance_futures,,,
-EVAA,38376,long,2026-11-26T09:14:23+00:00,2.77884905,2.09164323,263,-24.73,0.71,-25.44,-3.53,t.me/binance_futures,,,
-BLESS,38466,long,2026-11-26T09:14:23+00:00,0.01680889,0.01700687,263,1.18,0.71,0.47,-3.47,t.me/binance_futures,,,
-PIEVERSE,38849,long,2026-11-26T09:17:10+00:00,3.83920363,3.96190449,130,3.2,0.71,2.49,0.53,t.me/binance_futures,,,
-ZEC,1437,short,2026-11-26T11:52:26+00:00,728.0044999,750.91559957,146,-3.15,0.71,-3.86,0.47,t.me/binance_futures,,,
-BTC,1,short,2026-11-26T15:06:50+00:00,60274.61045384,59007.89220671,110,2.1,0.71,1.39,0.86,t.me/binance_futures,,,
-ETH,1027,short,2026-11-26T15:07:05+00:00,1680.395393,1642.22831565,125,2.27,0.71,1.56,1.3,t.me/binance_futures,,,
-ZEC,1437,short,2026-11-26T20:23:29+00:00,717.22349374,740.24318524,209,-3.21,0.71,-3.92,-0.55,t.me/binance_futures,,,
-BTC,1,long,2026-11-27T09:13:22+00:00,61736.09420258,59570.79521936,202,-3.51,0.71,-4.22,-0.11,t.me/binance_futures,,,
+BTC,,short,2026-11-18T20:15:11+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:06.553Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BTC,,short,2026-11-19T00:33:23+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:07.042Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+IRYS,,long,2026-11-19T00:34:05+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:07.271Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+IRYS,,long,2026-11-19T00:53:19+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:07.508Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+CROSS,,long,2026-11-19T00:59:15+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:07.743Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+CROSS,,long,2026-11-19T01:01:55+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:08.003Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+IRYS,,long,2026-11-19T01:20:12+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:08.229Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+CROSS,,long,2026-11-19T02:01:35+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:08.717Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+IRYS,,long,2026-11-19T04:07:55+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:08.947Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ICNT,,long,2026-11-19T16:38:57+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:09.184Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ICNT,,long,2026-11-20T08:40:35+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:09.415Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+EVAA,,long,2026-11-20T12:51:43+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:09.647Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ETH,,short,2026-11-20T16:40:35+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:09.880Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BTC,,short,2026-11-20T18:13:31+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:11.170Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+EVAA,,long,2026-11-21T01:22:39+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:11.415Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BLESS,,long,2026-11-21T06:56:17+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:11.659Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+ICNT,,long,2026-11-21T14:16:50+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:11.894Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+IDOL,,long,2026-11-21T18:50:32+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:12.134Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+IDOL,,long,2026-11-22T04:15:44+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:12.380Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ENSO,,long,2026-11-22T04:52:48+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:12.638Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+BTC,,long,2026-11-22T19:20:50+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:12.878Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ARIA,,long,2026-11-22T20:47:20+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:13.118Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+ARIA,,long,2026-11-23T04:39:17+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:13.356Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+PIEVERSE,,long,2026-11-23T10:44:37+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:13.614Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ARIA,,long,2026-11-23T12:17:46+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:13.855Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+PIEVERSE,,long,2026-11-23T12:20:31+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:14.080Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BTC,,long,2026-11-23T14:50:30+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:14.308Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ELSA,,long,2026-11-23T15:35:37+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:14.546Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+ARIA,,long,2026-11-23T17:22:56+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:14.840Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BTC,,long,2026-11-23T17:37:24+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:15.077Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ETH,,short,2026-11-23T17:41:18+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:15.302Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+CAP,,long,2026-11-23T19:13:15+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:15.545Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BLESS,,long,2026-11-24T09:19:28+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:15.778Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+BLESS,,long,2026-11-24T09:22:13+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:16.006Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+LISTA,,long,2026-11-24T12:51:43+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:16.248Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+BTC,,short,2026-11-25T01:43:52+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:16.482Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ETH,,short,2026-11-25T01:43:52+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:16.706Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+ZEC,,short,2026-11-25T01:43:52+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:17.000Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ZEC,,short,2026-11-25T01:46:58+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:17.242Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BTC,,short,2026-11-25T01:47:37+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:17.479Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ETH,,short,2026-11-25T01:48:21+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:17.705Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+SOL,,short,2026-11-25T01:49:40+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:17.929Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+MMT,,long,2026-11-25T18:02:11+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:18.157Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ZEC,,short,2026-11-25T19:25:30+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:18.403Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+EVAA,,long,2026-11-26T09:14:23+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:18.649Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BLESS,,long,2026-11-26T09:14:23+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:18.895Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+PIEVERSE,,long,2026-11-26T09:17:10+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:19.135Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ZEC,,short,2026-11-26T11:52:26+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:19.372Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BTC,,short,2026-11-26T15:06:50+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:19.597Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
+ETH,,short,2026-11-26T15:07:05+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:19.829Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+ZEC,,short,2026-11-26T20:23:29+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:20.054Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BTC,,long,2026-11-27T09:13:22+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:20.291Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
 BTC,1,long,2026-11-27T09:13:33+00:00,61736.09420258,59570.79521936,213,-3.51,0.71,-4.22,-0.11,t.me/binance_futures,,,
 BTC,1,long,2026-11-27T09:52:39+00:00,61587.96081706,59495.89641547,159,-3.4,0.71,-4.11,-0.13,t.me/binance_futures,,,
 BTC,1,long,2026-11-27T13:55:54+00:00,61477.58138178,59029.11673578,54,-3.98,0.71,-4.69,0.16,t.me/binance_futures,,,
@@ -112,8 +112,8 @@ FIGHT,38963,long,2026-12-10T13:56:38+00:00,0.03079325,0.03445451,98,11.89,0.71,1
 FIGHT,38963,long,2026-12-10T14:02:43+00:00,0.02959393,0.03448645,163,16.53,0.71,15.82,-1.45,t.me/binance_futures,,,
 FIGHT,38963,long,2026-12-11T04:08:00+00:00,0.03141678,0.0308082,180,-1.94,0.71,-2.65,-0.16,t.me/binance_futures,,,
 FIGHT,38963,long,2026-12-11T08:06:47+00:00,0.03751968,0.03103778,107,-17.28,0.71,-17.99,8.36,t.me/binance_futures,,,
-BTW,,long,2026-12-12T03:53:03+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T03:53:03+00:00),
-BTW,,long,2026-12-12T04:04:17+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T04:04:17+00:00),
+BTW,,long,2026-12-12T03:53:03+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:20.663Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":0,""credit_count"":0,""notice"":null}}"
+BTW,,long,2026-12-12T04:04:17+00:00,,,,,,,,,,,"CMC API 402: {""status"":{""timestamp"":""2026-12-13T04:21:20.900Z"",""error_code"":1004,""error_message"":""Your API Key's subscription plan has expired."",""elapsed"":1,""credit_count"":0,""notice"":null}}"
 BTW,,long,2026-12-12T04:36:41+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T04:36:41+00:00),
 BTW,,long,2026-12-12T05:18:29+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T05:18:29+00:00),
 BTW,,long,2026-12-12T08:05:42+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T08:05:42+00:00),
@@ -122,3 +122,5 @@ BTW,,long,2026-12-12T09:18:45+00:00,,,,,,,,t.me/binance_futures,True,horizon not
 BARD,,long,2026-12-12T16:53:11+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T16:53:11+00:00),
 BTW,,long,2026-12-12T16:57:44+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T16:57:44+00:00),
 INIT,,long,2026-12-12T18:09:13+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-13T18:09:13+00:00),
+IDOL,,long,2026-12-13T00:21:51+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-14T00:21:51+00:00),
+FIGHT,,long,2026-12-13T03:49:08+00:00,,,,,,,,t.me/binance_futures,True,horizon not elapsed (exit 2026-12-14T03:49:08+00:00),
