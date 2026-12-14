@@ -146,3 +146,5 @@
 {"added_at": "2026-12-14T10:21:07+00:00", "called_at": "2026-12-14T05:40:53+00:00", "coin": "EDEN", "direction": "long", "evidence": "[2026-12-14T05:40:53+00:00] #EDEN BULLISH", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-14T10:21:07+00:00", "called_at": "2026-12-14T06:13:08+00:00", "coin": "ETH", "direction": "long", "evidence": "[2026-12-14T06:13:08+00:00] Vitalik calling me to buy Ethereum.", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-14T10:21:07+00:00", "called_at": "2026-12-14T06:13:31+00:00", "coin": "ETH", "direction": "long", "evidence": "[2026-12-14T06:13:31+00:00] #ETH BULLISH  Target 44k", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-14T16:20:35+00:00", "called_at": "2026-12-14T15:10:48+00:00", "coin": "INIT", "direction": "long", "evidence": "[2026-12-14T15:10:48+00:00] #INIT BULLISH", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-14T16:20:35+00:00", "called_at": "2026-12-14T15:22:34+00:00", "coin": "ICNT", "direction": "long", "evidence": "[2026-12-14T15:22:34+00:00] #ICNT BULLISH", "source": "t.me/binance_futures"}
