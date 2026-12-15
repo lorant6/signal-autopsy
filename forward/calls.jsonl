@@ -155,3 +155,5 @@
 {"added_at": "2026-12-15T10:20:45+00:00", "called_at": "2026-12-15T07:16:08+00:00", "coin": "STRK", "direction": "long", "evidence": "[2026-12-15T07:16:08+00:00] #STRK BULLISH", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-15T10:20:45+00:00", "called_at": "2026-12-15T07:27:47+00:00", "coin": "STRK", "direction": "long", "evidence": "[2026-12-15T07:27:47+00:00] #STRK BULLISH", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-15T10:20:45+00:00", "called_at": "2026-12-15T07:34:54+00:00", "coin": "ICNT", "direction": "long", "evidence": "[2026-12-15T07:34:54+00:00] #ICNT Bullish", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-15T16:21:01+00:00", "called_at": "2026-12-15T14:42:01+00:00", "coin": "BTC", "direction": "short", "evidence": "[2026-12-15T14:42:01+00:00] #BTC SHORT", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-15T16:21:01+00:00", "called_at": "2026-12-15T14:43:07+00:00", "coin": "ETH", "direction": "short", "evidence": "[2026-12-15T14:43:07+00:00] #ETH SHORT", "source": "t.me/binance_futures"}
