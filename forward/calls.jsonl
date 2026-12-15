@@ -149,3 +149,4 @@
 {"added_at": "2026-12-14T16:20:35+00:00", "called_at": "2026-12-14T15:10:48+00:00", "coin": "INIT", "direction": "long", "evidence": "[2026-12-14T15:10:48+00:00] #INIT BULLISH", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-14T16:20:35+00:00", "called_at": "2026-12-14T15:22:34+00:00", "coin": "ICNT", "direction": "long", "evidence": "[2026-12-14T15:22:34+00:00] #ICNT BULLISH", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-14T22:20:52+00:00", "called_at": "2026-12-14T18:17:53+00:00", "coin": "STRK", "direction": "long", "evidence": "[2026-12-14T18:17:53+00:00] #STRK BULLISH", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-15T04:20:41+00:00", "called_at": "2026-12-15T04:03:13+00:00", "coin": "FIGHT", "direction": "long", "evidence": "[2026-12-15T04:03:13+00:00] Bot more #FIGHT   TP 1-1.7$", "source": "t.me/binance_futures"}
