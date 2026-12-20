@@ -220,3 +220,4 @@
 {"added_at": "2026-12-19T22:21:20+00:00", "called_at": "2026-12-19T19:37:33+00:00", "coin": "INIT", "direction": "long", "evidence": "[2026-12-19T19:37:33+00:00] #INIT Add more LONG", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-19T22:21:20+00:00", "called_at": "2026-12-19T20:04:15+00:00", "coin": "INIT", "direction": "long", "evidence": "[2026-12-19T20:04:15+00:00] #INIT Add more LONG", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-19T22:21:20+00:00", "called_at": "2026-12-19T20:14:54+00:00", "coin": "BIRB", "direction": "long", "evidence": "[2026-12-19T20:14:54+00:00] #BIRB Bullish", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-20T04:20:41+00:00", "called_at": "2026-12-20T02:22:31+00:00", "coin": "BARD", "direction": "long", "evidence": "[2026-12-20T02:22:31+00:00] #BARD BULLISH", "source": "t.me/binance_futures"}
