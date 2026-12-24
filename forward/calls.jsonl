@@ -276,3 +276,6 @@
 {"added_at": "2026-12-24T10:20:46+00:00", "called_at": "2026-12-24T07:49:31+00:00", "coin": "BIRB", "direction": "long", "evidence": "[2026-12-24T07:49:31+00:00] #BIRB Bullish", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-24T10:20:46+00:00", "called_at": "2026-12-24T07:58:19+00:00", "coin": "BIRB", "direction": "long", "evidence": "[2026-12-24T07:58:19+00:00] #BIRB Bullish", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-24T10:20:46+00:00", "called_at": "2026-12-24T09:43:43+00:00", "coin": "STRK", "direction": "long", "evidence": "[2026-12-24T09:43:43+00:00] #STRK Any price below 0.07 is for Buying.  TP 1.4$", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-24T16:21:56+00:00", "called_at": "2026-12-24T12:15:09+00:00", "coin": "ZEC", "direction": "long", "evidence": "[2026-12-24T12:15:09+00:00] #ZEC wave 5 to 100B$  7x from here", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-24T16:21:56+00:00", "called_at": "2026-12-24T16:11:34+00:00", "coin": "BTC", "direction": "long", "evidence": "[2026-12-24T16:11:34+00:00] LONG #BTC Long #ETH", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-24T16:21:56+00:00", "called_at": "2026-12-24T16:11:34+00:00", "coin": "ETH", "direction": "long", "evidence": "[2026-12-24T16:11:34+00:00] LONG #BTC Long #ETH", "source": "t.me/binance_futures"}
