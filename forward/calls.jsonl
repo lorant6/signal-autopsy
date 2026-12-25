@@ -282,3 +282,5 @@
 {"added_at": "2026-12-24T22:20:49+00:00", "called_at": "2026-12-24T18:15:15+00:00", "coin": "BIRB", "direction": "long", "evidence": "[2026-12-24T18:15:15+00:00] #BIRB Bullish", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-25T04:20:46+00:00", "called_at": "2026-12-25T02:09:12+00:00", "coin": "BTC", "direction": "long", "evidence": "[2026-12-25T02:09:12+00:00] LONG #BTC Long #ETH", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-25T04:20:46+00:00", "called_at": "2026-12-25T02:09:12+00:00", "coin": "ETH", "direction": "long", "evidence": "[2026-12-25T02:09:12+00:00] LONG #BTC Long #ETH", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-25T10:20:58+00:00", "called_at": "2026-12-25T07:36:04+00:00", "coin": "BTC", "direction": "long", "evidence": "[2026-12-25T07:36:04+00:00] #BTC Add more long", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-25T10:20:58+00:00", "called_at": "2026-12-25T08:02:54+00:00", "coin": "BTC", "direction": "long", "evidence": "[2026-12-25T08:02:54+00:00] #BTC Add more long", "source": "t.me/binance_futures"}
