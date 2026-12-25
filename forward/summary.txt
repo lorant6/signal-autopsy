@@ -1,8 +1,8 @@
 n = 0
-failed = 278
-pending = 8
+failed = 281
+pending = 6
 note = no call could be scored
 
 Signal Autopsy — forward book · t.me/binance_futures
-nothing settled yet: 8 open · 278 unpriceable
+nothing settled yet: 6 open · 281 unpriceable
 no call could be scored
