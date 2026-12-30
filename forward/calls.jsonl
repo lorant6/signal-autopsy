@@ -330,3 +330,6 @@
 {"added_at": "2026-12-30T16:21:16+00:00", "called_at": "2026-12-30T12:33:33+00:00", "coin": "STRK", "direction": "long", "evidence": "[2026-12-30T12:33:33+00:00] LONG #ZEC  LONG #STRK", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-30T16:21:16+00:00", "called_at": "2026-12-30T13:57:09+00:00", "coin": "STRK", "direction": "long", "evidence": "[2026-12-30T13:57:09+00:00] Add more #STRK", "source": "t.me/binance_futures"}
 {"added_at": "2026-12-30T16:21:16+00:00", "called_at": "2026-12-30T14:16:04+00:00", "coin": "ZEC", "direction": "long", "evidence": "[2026-12-30T14:16:04+00:00] Add more #ZEC", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-30T22:21:25+00:00", "called_at": "2026-12-30T16:52:04+00:00", "coin": "HOME", "direction": "long", "evidence": "[2026-12-30T16:52:04+00:00] Bot more #HOME", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-30T22:21:25+00:00", "called_at": "2026-12-30T18:49:54+00:00", "coin": "STRK", "direction": "long", "evidence": "[2026-12-30T18:49:54+00:00] Add more #STRK", "source": "t.me/binance_futures"}
+{"added_at": "2026-12-30T22:21:25+00:00", "called_at": "2026-12-30T18:58:39+00:00", "coin": "MAGMA", "direction": "short", "evidence": "[2026-12-30T18:58:39+00:00] #MAGMA Short  1x lev only  Small size", "source": "t.me/binance_futures"}
