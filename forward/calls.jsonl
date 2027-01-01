@@ -342,3 +342,5 @@
 {"added_at": "2026-12-31T22:20:45+00:00", "called_at": "2026-12-31T18:31:56+00:00", "coin": "ETH", "direction": "long", "evidence": "[2026-12-31T18:31:56+00:00] Long #BTC  Long #ETH", "source": "t.me/binance_futures"}
 {"added_at": "2027-01-01T04:20:48+00:00", "called_at": "2027-01-01T00:32:17+00:00", "coin": "BTC", "direction": "long", "evidence": "[2027-01-01T00:32:17+00:00] Happy new year 2027  Add more long #BTC #ETH", "source": "t.me/binance_futures"}
 {"added_at": "2027-01-01T04:20:48+00:00", "called_at": "2027-01-01T00:32:17+00:00", "coin": "ETH", "direction": "long", "evidence": "[2027-01-01T00:32:17+00:00] Happy new year 2027  Add more long #BTC #ETH", "source": "t.me/binance_futures"}
+{"added_at": "2027-01-01T10:20:50+00:00", "called_at": "2027-01-01T04:24:29+00:00", "coin": "ZEC", "direction": "long", "evidence": "[2027-01-01T04:24:29+00:00] Bot more ZEC 1k | STRK 0.07", "source": "t.me/binance_futures"}
+{"added_at": "2027-01-01T10:20:50+00:00", "called_at": "2027-01-01T04:24:29+00:00", "coin": "STRK", "direction": "long", "evidence": "[2027-01-01T04:24:29+00:00] Bot more ZEC 1k | STRK 0.07", "source": "t.me/binance_futures"}
